@@ -18,18 +18,6 @@ When a model has a property defined as `Ref<T>`, attempting to filter using `Mod
 npm install
 ```
 
-## Running
-
-Make sure you have MongoDB running at `mongodb://localhost:27017`.
-
-```bash
-# To see the TypeScript errors:
-npm run build
-
-# To execute (ignoring type errors if necessary):
-npm run dev
-```
-
 ## Bug Demonstration
 
 In `src/index.ts`, the following queries fail type validation:
