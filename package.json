@@ -1,0 +1,23 @@
+{
+  "name": "typegoose-repro",
+  "version": "1.0.0",
+  "description": "Repro repository for Typegoose 13 Ref filtering bug",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "keywords": ["typegoose", "mongoose", "bug-repro"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@typegoose/typegoose": "^13.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.0.0"
+  }
+}
+
